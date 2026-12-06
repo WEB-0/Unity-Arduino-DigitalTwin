@@ -1,0 +1,57 @@
+# Unity regenerates these on each machine.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+
+# Distribute standalone players separately from the Unity source.
+/[Bb]uild/
+/[Bb]uilds/
+/Build.zip
+/*_BurstDebugInformation_DoNotShip/
+
+# Local editor, assistant and OS files
+/.claude/
+/.codex/
+/.vs/
+/.vscode/
+/.idea/
+/.vsconfig
+/*.csproj
+/*.sln
+/*.slnx
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pfx
+*.keystore
+*.jks
+
+# Nested student projects use their own generated files.
+/lessons/ServoLesson/[Ll]ibrary/
+/lessons/ServoLesson/[Tt]emp/
+/lessons/ServoLesson/[Oo]bj/
+/lessons/ServoLesson/[Ll]ogs/
+/lessons/ServoLesson/UserSettings/
+/lessons/ServoLesson/MemoryCaptures/
+/lessons/ServoLesson/Recordings/
+/lessons/ServoLesson/[Bb]uild/
+/lessons/ServoLesson/[Bb]uilds/
+/lessons/ServoLesson/*.csproj
+/lessons/ServoLesson/*.sln*
+/lessons/*/.vscode/
+/lessons/*/.vs/
+/lessons/*/.idea/
+/lessons/*/.claude/
+/lessons/*/.codex/
+~$*.docx
+~$*.pptx
